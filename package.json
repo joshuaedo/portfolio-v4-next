@@ -25,5 +25,8 @@
   },
   "devDependencies": {
     "@types/react": "^18.2.12"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

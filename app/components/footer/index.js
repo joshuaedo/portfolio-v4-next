@@ -28,7 +28,7 @@ export default function Footer() {
               />
             </Link>
             <Link
-              href="https://twitter.com/thegr8joshua"
+              href="https://x.com/j0shuaedo"
               target="_blank"
               rel="noopener noreferrer"
             >
